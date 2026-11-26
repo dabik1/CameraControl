@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Camera Control</string>
+    <string name="settings_title">Налаштування</string>
+    <string name="widget_name">Керування воротами</string>
+    <string name="widget_description">Кнопки керування воротами з Camera Control System</string>
+</resources>

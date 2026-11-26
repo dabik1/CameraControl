@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/widget_background"
+    android:padding="8dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📹 Camera Control"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:gravity="center"
+        android:paddingBottom="4dp" />
+
+    <!-- Динамічні кнопки воріт -->
+    <ListView
+        android:id="@+id/listButtons"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="4dp"
+        android:scrollbars="none" />
+
+    <TextView
+        android:id="@+id/tvEmptyWidget"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="Налаштуйте\nпідключення"
+        android:textSize="12sp"
+        android:textColor="#AAFFFFFF"
+        android:visibility="gone" />
+
+    <!-- Відкрити додаток -->
+    <FrameLayout
+        android:id="@+id/btnLaunchApp"
+        android:layout_width="match_parent"
+        android:layout_height="36dp"
+        android:layout_marginTop="4dp"
+        android:background="@drawable/btn_widget_launch"
+        android:clickable="true"
+        android:focusable="true">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="📺 Відкрити камери"
+            android:textSize="13sp"
+            android:textColor="#FFFFFF" />
+
+    </FrameLayout>
+</LinearLayout>
